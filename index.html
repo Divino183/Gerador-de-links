@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Gerador de links</title>
+</head>
+<body>
+    <header>
+        <div class="logo-header">
+            <img src="./assets/logoWhatsapp.png" alt="logo-do-WhatsApp" class="logo">
+            <h1>WhatsApp Link Gerador</h1>
+        </div>
+        <p>Gere links para conversas no WhatsApp com mensagens pré-definidas.</p>
+    </header>
+    <main>
+
+        <section class="inputs">
+
+            <label>
+                Número do WhatsApp
+                <input type="number" placeholder="Digite seu número">
+            </label>
+
+            <label>
+                Mensagem Padrão (Opcional)
+                <textarea placeholder="Digite sua mensagem" id="message"></textarea>
+            </label>
+
+            <button onclick="generate()"><i class="fa-brands fa-whatsapp"></i>Gerar Link</button>
+
+        </section>
+
+        <section class="result">
+
+            <label>
+                Copie Seu Link
+                <textarea placeholder="Seu link Aparecera aqui" id="report"></textarea>
+                <button id="copy">Copia link</button>
+            </label>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Todos os direitos reservado - créditos <a href="https://www.tiktok.com/@divino_183" target="_blank">@divino_183</a></p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
